@@ -1,1 +1,1 @@
-Stock initial : 100
+Stock initial : 150
